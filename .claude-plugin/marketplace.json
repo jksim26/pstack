@@ -1,0 +1,13 @@
+{
+  "name": "jk-pstack",
+  "owner": { "name": "jksim26" },
+  "description": "Vetted copy of pstack for Claude Code, with the session-start routing hook removed.",
+  "plugins": [
+    {
+      "name": "pstack",
+      "source": "./plugins/pstack",
+      "description": "pstack skills (workflow, review, writing) without hooks. Original by Lauren Tan (poteto), port by Michael Denyer.",
+      "version": "0.9.181-jk.1"
+    }
+  ]
+}

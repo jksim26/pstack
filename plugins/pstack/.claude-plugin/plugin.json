@@ -1,0 +1,9 @@
+{
+  "name": "pstack",
+  "displayName": "pstack (vetted copy)",
+  "version": "0.9.181-jk.1",
+  "description": "Vetted, hook-free copy of the Claude Code port of poteto's pstack: workflow, review and writing skills (unslop, technical-writing, bro and more). Original pstack by Lauren Tan (poteto); Claude Code port by Michael Denyer.",
+  "author": { "name": "jksim26" },
+  "license": "MIT",
+  "keywords": ["pstack", "skills", "unslop", "writing", "code-review", "tdd"]
+}
